@@ -1,0 +1,18 @@
+On clean code: 
+"Truth can only be found in one place: the code." — Robert C. Martin,
+
+Clean CodeOn system design:
+"One of the things that Java is good at is giving you this homogeneous view of a reality that's usually very heterogeneous." — James Gosling,
+
+Creator of JavaOn robust APIs: 
+"Never return null in place of an empty array or collection. It makes your API more difficult to use and more prone to error." — Joshua Bloch, 
+
+Effective JavaOn threading: 
+"It is far easier to design a class to be thread-safe than to retrofit it for thread safety later." — Brian Goetz, 
+
+Java Concurrency in Practice😂 Humor & Satire
+"If Java had true garbage collection, most programs would delete themselves upon execution." — Robert Sewell
+
+"The definition of Hell is working with dates in Java... Every single one of them screws it up." — Dick Wall
+
+"Java: write once, run away!""Java is to JavaScript as ham is to hamster."
